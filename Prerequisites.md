@@ -1,5 +1,3 @@
-# Prerequisites
-
 In order to be able to use these scripts a few external dependencies have to be met. Most of them should already be installed on any Linux distribution.
 
 Order of the list is from what you probably have to install yourself to what probably is installed anyway:
