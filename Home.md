@@ -12,7 +12,6 @@ This wiki will guide you through the setup and usage of the tool set.
 1. [[Installation]]
 1. [[Instance management]]
 1. [[Backups]]
-1. [[Release Notes]]
 1. [[Uninstall]]
 
 More information for **Luna Multiplayer** [here](http://lunamultiplayer.com/)
