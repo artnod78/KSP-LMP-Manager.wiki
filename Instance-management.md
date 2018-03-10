@@ -1,6 +1,14 @@
 With the instance management you can create a new server instance, edit existing instances or delete them. You can also list all defined instances and show the status of a single instance.
 
 **Table of contents**
+1. [Creating](#creating)
+1. [Printing configuration](#printing-configuration)
+1. [Editing](#editing)
+1. [Deleting](#deleting)
+1. [Listing](#listing)
+1. [Start/Stop](#startstop)
+1. [Status](#status)
+
 ## Creating
 To create a new instance enter the following command:  
 ``lmm.sh instances create``  
