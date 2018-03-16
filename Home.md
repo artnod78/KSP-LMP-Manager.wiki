@@ -1,4 +1,3 @@
-# Linux Management Scripts for Luna Multi Player Server 
 The **Linux Management scripts** aim to provide a full management tool set for multiple **Luna Multi Player Server**. They allow to simply manage most aspects of the server
 
   * Installing/updating LMPServer mod
