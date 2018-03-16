@@ -54,7 +54,7 @@ cp -R $TMPPATH/KSP-DMP-Manager-master/scripts/* /
 3. Open the file /etc/lmm.conf in the editor of your choice and edit the values. All values can be kept at their default if you did stick to the paths and names given in this tutorial. If you are not running a Debian based distribution make sure the paths for the commands defined at the end are correct.  
 
 4. Make the server start at system boot:  
-``update-rc.d lmm.sh defaults``
+``systemctl enable lmm.service``
 ### Secure the files
 Make the global config file lmm.conf only accessible to the root user:
 ```
