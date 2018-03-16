@@ -36,7 +36,7 @@ This guide will assume that the following paths will be used. You can use differ
  * **/etc/lmm.conf**: Global configuration options
  * **/etc/bash_completion.d/lmm**: Bash-completion configuration to auto-complete the commands for the scripts
  * **/etc/cron.d/lmm**: Cron job for game backups
- * **/etc/init.d/lmm.sh**: Init script to start/stop the instances on host boot/shutdown
+ * **/etc/systemd/system/lmm.service**: SysD file to start/stop the instances on host boot/shutdown
 ### Useraccount dedicated to running lmp
 As running the game as root is highly insecure create a new user just for the server.  
 ``useradd -d /home/ksp -m -r -s /bin/bash -U ksp``  
@@ -71,7 +71,7 @@ chown ksp.ksp /etc/init.d/lmm.sh
 chown ksp.ksp /etc/bash_completion.d/lmm
 chown ksp.ksp /usr/local/bin/lmm.sh
 chown ksp.ksp /usr/local/lib/lmm -R
-chmod 0755 /etc/init.d/lmm.sh
+chmod 0777 /etc/systemd/system/lmm.service
 chmod 0755 /etc/bash_completion.d/lmm
 chmod 0755 /usr/local/bin/lmm.sh
 chmod 0755 /usr/local/lib/lmm -R
@@ -79,14 +79,17 @@ chmod 0755 /usr/local/lib/lmm -R
 ### Bash Completion
 If you want to use auto completion for the scripts (i.e. pressing \<TAB\> to complete the current parameter, \<TAB\>\<TAB\> to get a list of valid things in the current location) you have to enable Bash completion. Add (or uncomment if existing) the following line has to /root/.bashrc:  
 ``. /etc/bash_completion``  
+
 ### Install the mod
 Run ``lmm.sh updateengine``. To test the auto completion (if enabled) enter lmm.sh and press \<TAB\> twice. It should show you the allowed commands. Enter an additional up and press \<TAB\> once again and it should complete to ``updateengine``.  
 This command will download and install LMPServer to the ``LMM_BASE`` and afterwards run first run itself. You can later on always run this command again to update the LMPServer files if there is an update on Github.
+
 ### Enable cron job for backups
 If you want the system to automatically backup the instance configurations and game saves edit the file /etc/cron.d/lmm:  
 ``0 *     * * *   root    nice -n 15 /usr/local/bin/lmm.sh backup``  
 (i.e. remove the hash character # from the start of the line).
 
 First two columns specify on which minute (0) and which hour (* = every hour) the backup will be run. Next three specify day, month and day of week (you probably want to keep * here).
+
 ## Initial setup done
 You can now continue with [[Instance management]]...
