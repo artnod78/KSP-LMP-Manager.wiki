@@ -20,7 +20,7 @@ Base UDP port (1024-65533) [8800]:
 Server description [Luna Server Description]:
 ...
  ```  
-When you are done with entering all parameters the config.xml will be saved and the instance is ready to be started.
+When you are done with entering all parameters the Settings.xml will be saved and the instance is ready to be started.
 ## Printing configuration
 To view the current configuration settings use:  
 ``lmm.sh instances print_config <instancename>``
