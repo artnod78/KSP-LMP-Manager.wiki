@@ -16,7 +16,7 @@ The following will guide through the basic setup of the scripts. If explicit com
 ## Automatic installation
 For a mostly automatic setup you can get the bootstrapper script and run it. This will do all the steps explained on this page in the section manual installation.
 ```
-wget https://raw.githubusercontent.com/artnod78/KSP-DMP-Manager/master/bootstrapper/bootstrap.sh
+wget https://raw.githubusercontent.com/artnod78/KSP-LMP-Manager/master/bootstrapper/bootstrap.sh
 chmod +x bootstrap.sh
 ./bootstrap.sh
 ```
@@ -43,13 +43,13 @@ As running the game as root is highly insecure create a new user just for the se
 This will create a user and group named ksp (last parameter) with home directory /home/ksp. Both can be changed but you will also have to adapt the other steps later on.
 ### Install the management script files
 1. Get the script files:  
-``wget https://github.com/artnod78/KSP-DMP-Manager/archive/master.zip -O /tmp/LmpManager.zip``  
+``wget https://github.com/artnod78/KSP-LMP-Manager/archive/master.zip -O /tmp/LmpManager.zip``  
 
 2. Extract the files to /:
 ```
 TMPPATH=`mktemp -d`
 unzip /tmp/LmpManager.zip -d $TMPPATH
-cp -R $TMPPATH/KSP-DMP-Manager-master/scripts/* /
+cp -R $TMPPATH/KSP-LMP-Manager-master/scripts/* /
 ``` 
 3. Open the file /etc/lmm.conf in the editor of your choice and edit the values. All values can be kept at their default if you did stick to the paths and names given in this tutorial. If you are not running a Debian based distribution make sure the paths for the commands defined at the end are correct.  
 
